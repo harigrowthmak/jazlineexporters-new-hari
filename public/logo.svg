@@ -1,0 +1,9 @@
+<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hexagonal outline with rounded corners -->
+  <path d="M24 3L42 13.5V34.5L24 45L6 34.5V13.5L24 3Z" fill="#D4A017" opacity="0.12"/>
+  <path d="M24 3L42 13.5V34.5L24 45L6 34.5V13.5L24 3Z" fill="none" stroke="#D4A017" stroke-width="1.5"/>
+  <!-- Route line -->
+  <line x1="10" y1="28" x2="38" y2="28" stroke="#D4A017" stroke-width="0.75" opacity="0.5"/>
+  <!-- J letterform, serif-inspired -->
+  <text x="16.5" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#D4A017">J</text>
+</svg>
